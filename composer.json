@@ -5,7 +5,9 @@
         }
     },
     "require": {
+        "php": ">=7.2.5",
         "google/apiclient": "^2.0",
-        "guzzlehttp/guzzle": "^7"
+        "guzzlehttp/guzzle": "^7.9",
+        "guzzlehttp/promises": "^2.0"
     }
 }
